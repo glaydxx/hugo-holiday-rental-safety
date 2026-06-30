@@ -1,0 +1,7 @@
+baseURL = "https://example.org/"
+languageCode = "en"
+title = "Rental Host Check"
+
+[params]
+  faceseekRef = "YOURCODE"
+  description = "Fake hosts reuse profile photos. Run a check before paying outside the platform."
